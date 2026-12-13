@@ -21,14 +21,6 @@ Kaizen is a clean, minimal productivity interface designed to streamline daily w
 - **Tooling & Build:** Vite
 - **Styling:** CSS
 
-## Demo
-
-A hosted demo has not been added yet.
-
-## Screenshots
-
-> TODO: Add a real screenshot from the running application.
-
 ## Run Locally
 
 ```bash
@@ -41,3 +33,7 @@ npm run dev
 ```bash
 npm run build
 ```
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
